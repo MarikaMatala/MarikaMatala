@@ -1,1 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="120" viewBox="0 0 840 120"><rect width="100%" height="100%" rx="8" fill="#0d1117"/><text x="24" y="42" fill="#e6edf3" font-family="Arial,sans-serif" font-size="16" font-weight="600">Most used programming languages</text><text x="24" y="72" fill="#9da7b3" font-family="Arial,sans-serif" font-size="13">Language percentages will be generated automatically by GitHub Actions.</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="246" viewBox="0 0 840 246">
+  <rect width="100%" height="100%" rx="8" fill="#0d1117"/>
+  <text x="18" y="25" fill="#e6edf3" font-size="13" font-weight="600">Most used languages · Public repositories</text>
+  <text x="18" y="43" fill="#9da7b3" font-size="10">Based on language bytes across 8 non-fork, non-archived repositories</text>
+  <text x="18" y="71" fill="#e6edf3" font-size="12">HTML</text>
+      <rect x="190" y="58" width="320" height="12" rx="4" fill="#21262d"/>
+      <rect x="190" y="58" width="118.85511020389785" height="12" rx="4" fill="#e34c26"/>
+      <text x="525" y="69" fill="#e6edf3" font-size="11">37.1%</text><text x="18" y="95" fill="#e6edf3" font-size="12">CSS</text>
+      <rect x="190" y="82" width="320" height="12" rx="4" fill="#21262d"/>
+      <rect x="190" y="82" width="100.64013568174825" height="12" rx="4" fill="#3178c6"/>
+      <text x="525" y="93" fill="#e6edf3" font-size="11">31.5%</text><text x="18" y="119" fill="#e6edf3" font-size="12">JavaScript</text>
+      <rect x="190" y="106" width="320" height="12" rx="4" fill="#21262d"/>
+      <rect x="190" y="106" width="48.61338956721424" height="12" rx="4" fill="#f1e05a"/>
+      <text x="525" y="117" fill="#e6edf3" font-size="11">15.2%</text><text x="18" y="143" fill="#e6edf3" font-size="12">Python</text>
+      <rect x="190" y="130" width="320" height="12" rx="4" fill="#21262d"/>
+      <rect x="190" y="130" width="33.353695601599966" height="12" rx="4" fill="#563d7c"/>
+      <text x="525" y="141" fill="#e6edf3" font-size="11">10.4%</text><text x="18" y="167" fill="#e6edf3" font-size="12">TypeScript</text>
+      <rect x="190" y="154" width="320" height="12" rx="4" fill="#21262d"/>
+      <rect x="190" y="154" width="12.554163883739953" height="12" rx="4" fill="#3572a5"/>
+      <text x="525" y="165" fill="#e6edf3" font-size="11">3.9%</text><text x="18" y="191" fill="#e6edf3" font-size="12">PHP</text>
+      <rect x="190" y="178" width="320" height="12" rx="4" fill="#21262d"/>
+      <rect x="190" y="178" width="3.7432553113250733" height="12" rx="4" fill="#89e051"/>
+      <text x="525" y="189" fill="#e6edf3" font-size="11">1.2%</text><text x="18" y="215" fill="#e6edf3" font-size="12">PLpgSQL</text>
+      <rect x="190" y="202" width="320" height="12" rx="4" fill="#21262d"/>
+      <rect x="190" y="202" width="2.240249750474661" height="12" rx="4" fill="#b07219"/>
+      <text x="525" y="213" fill="#e6edf3" font-size="11">0.7%</text>
+</svg>
