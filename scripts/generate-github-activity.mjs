@@ -49,7 +49,7 @@ function makeCalendarSvg(weeks, total) {
   const left = 42;
   const top = 43;
   const width = left + weeks.length * step + 14;
-  const height = 153;
+  const height = 170;
   const months = [];
   let previousMonth = "";
   weeks.forEach((week, index) => {
@@ -63,13 +63,13 @@ function makeCalendarSvg(weeks, total) {
       previousMonth = key;
     }
   });
-  const labels = ["Mon", "Wed", "Fri"].map((label, index) =>
+  const labels = ["Sun", "Tue", "Thu"].map((label, index) =>
     `<text x="5" y="${top + (index * 2 + 1) * step + 8}" fill="#9da7b3" font-size="9">${label}</text>`
   ).join("");
   const squares = weeks.map((week, weekIndex) =>
     week.contributionDays.map((day) => {
       const date = new Date(`${day.date}T12:00:00Z`);
-      const weekday = (date.getUTCDay() + 6) % 7;
+      const weekday = date.getUTCDay();
       const x = left + weekIndex * step;
       const y = top + weekday * step;
       return `<rect x="${x}" y="${y}" width="${cell}" height="${cell}" rx="2" fill="${contributionColor(day.contributionCount)}"><title>${escapeXml(day.date)}: ${day.contributionCount} contributions</title></rect>`;
@@ -79,8 +79,8 @@ function makeCalendarSvg(weeks, total) {
   <rect width="100%" height="100%" rx="8" fill="#0d1117"/>
   <text x="5" y="16" fill="#e6edf3" font-size="12" font-weight="600">Contribution calendar · ${total.toLocaleString("en")} contributions in the past year</text>
   ${months.join("")}${labels}${squares}
-  <text x="${left}" y="145" fill="#9da7b3" font-size="9">Less</text>
-  ${[0, 1, 2, 3, 4].map((n) => `<rect x="${left + 30 + n * 16}" y="136" width="11" height="11" rx="2" fill="${contributionColor([0, 1, 3, 6, 10][n])}"/>`).join("")}
+  <text x="${left}" y="163" fill="#9da7b3" font-size="9">Less</text>
+  ${[0, 1, 2, 3, 4].map((n) => `<rect x="${left + 30 + n * 16}" y="154" width="11" height="11" rx="2" fill="${contributionColor([0, 1, 3, 6, 10][n])}"/>`).join("")}
   <text x="${left + 116}" y="145" fill="#9da7b3" font-size="9">More</text>
 </svg>`;
 }
