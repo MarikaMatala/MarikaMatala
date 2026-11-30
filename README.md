@@ -123,23 +123,18 @@ software testing | ohjelmistotestaus.
 
 ## 📊 GitHub activity | GitHub-aktiivisuus
 
+The charts below are generated and hosted in this repository. GitHub Actions refreshes them automatically, so they do not depend on third-party image services. | Alla olevat kaaviot luodaan ja tallennetaan tähän repositorioon. GitHub Actions päivittää ne automaattisesti, joten ne eivät ole riippuvaisia ulkopuolisista kuvapalveluista.
+
 <p align="center">
-  <a href="https://github.com/MarikaMatala">
-    <img src="https://ghchart.rshah.org/CC5500/MarikaMatala" alt="GitHub contribution activity heatmap" width="420">
-  </a>
-  <a href="https://ghstats.dev/api/langs?username=MarikaMatala&theme=dark&layout=bar&max_langs=12&hide_border=true&bg=0D1117&text=E6EDF3&title_color=CC5500">
-    <img src="https://ghstats.dev/api/langs?username=MarikaMatala&theme=dark&layout=bar&max_langs=12&hide_border=true&bg=0D1117&text=E6EDF3&title_color=CC5500" alt="Most used programming languages with percentages in public repositories" width="420">
-  </a>
+  <img src="./assets/github-contributions.svg" alt="GitHub contribution calendar for the past year" width="100%">
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MarikaMatala&bg_color=0D1117&color=E6EDF3&line=CC5500&point=79B8B8&area=true&hide_border=true&custom_title=GitHub%20Activity%20%7C%20Last%2031%20Days" alt="GitHub activity graph showing contributions over the last 31 days" width="100%">
+  <img src="./assets/github-activity.svg" alt="GitHub contribution activity over the past 31 days" width="100%">
 </p>
 
 <p align="center">
-  <a href="https://github.com/MarikaMatala">
-    <img src="https://github-readme-stats.vercel.app/api?username=MarikaMatala&show_icons=true&hide_border=true&bg_color=0D1117&title_color=CC5500&icon_color=79B8B8&text_color=E6EDF3&include_all_commits=true" alt="GitHub statistics including commits, stars, and other activity" width="420">
-  </a>
+  <img src="./assets/github-languages.svg" alt="Programming language distribution across public repositories, shown as percentages" width="100%">
 </p>
 
 ---
