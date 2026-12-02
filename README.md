@@ -21,7 +21,7 @@ Olen Suomessa asuva **tieto- ja viestintätekniikan insinööri (AMK)** ja valmi
 
 **Currently looking for | Etsin tällä hetkellä:** entry-level and junior roles, as well as paid graduate, trainee and other early-career opportunities open to graduates. I am not looking for unpaid work or degree-required internships. | entry- ja junior-tason työtehtäviä sekä palkallisia graduate-, trainee- ja muita uran alkuvaiheen mahdollisuuksia, jotka soveltuvat jo valmistuneille. En etsi palkattomia töitä tai tutkintoon kuuluvia harjoitteluja.
 
-**Location | Sijainti:** Helsinki metropolitan area preferred for on-site or hybrid work; also open to suitable opportunities in Jyväskylä, remote work and international opportunities. Available for on-site work from **January 2027**. | Ensisijaisesti pääkaupunkiseutu lähi- ja hybridityössä; myös sopivat mahdollisuudet Jyväskylässä, etätyö ja kansainväliset tehtävät kiinnostavat. Voin aloittaa lähityössä **tammikuussa 2027**.
+**Location | Sijainti:** Helsinki metropolitan area preferred for on-site or hybrid work; also open to suitable opportunities in Jyväskylä, remote work and international opportunities. Available for on-site work from **02/2027**. | Ensisijaisesti pääkaupunkiseutu lähi- ja hybridityössä; myös sopivat mahdollisuudet Jyväskylässä, etätyö ja kansainväliset tehtävät kiinnostavat. Voin aloittaa lähityössä **02/2027**.
 
 ---
 
