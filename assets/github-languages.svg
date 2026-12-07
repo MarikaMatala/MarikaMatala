@@ -4,24 +4,24 @@
   <text x="18" y="43" fill="#9da7b3" font-size="10">Based on language bytes across 8 non-fork, non-archived repositories</text>
   <text x="18" y="71" fill="#e6edf3" font-size="12">HTML</text>
       <rect x="190" y="58" width="320" height="12" rx="4" fill="#21262d"/>
-      <rect x="190" y="58" width="118.85490432989653" height="12" rx="4" fill="#e34c26"/>
+      <rect x="190" y="58" width="118.87245098958822" height="12" rx="4" fill="#e34c26"/>
       <text x="525" y="69" fill="#e6edf3" font-size="11">37.1%</text><text x="18" y="95" fill="#e6edf3" font-size="12">CSS</text>
       <rect x="190" y="82" width="320" height="12" rx="4" fill="#21262d"/>
-      <rect x="190" y="82" width="100.64174062646869" height="12" rx="4" fill="#3178c6"/>
-      <text x="525" y="93" fill="#e6edf3" font-size="11">31.5%</text><text x="18" y="119" fill="#e6edf3" font-size="12">JavaScript</text>
+      <rect x="190" y="82" width="100.63296126066973" height="12" rx="4" fill="#3178c6"/>
+      <text x="525" y="93" fill="#e6edf3" font-size="11">31.4%</text><text x="18" y="119" fill="#e6edf3" font-size="12">JavaScript</text>
       <rect x="190" y="106" width="320" height="12" rx="4" fill="#21262d"/>
-      <rect x="190" y="106" width="48.61116296609684" height="12" rx="4" fill="#f1e05a"/>
+      <rect x="190" y="106" width="48.60692242753963" height="12" rx="4" fill="#f1e05a"/>
       <text x="525" y="117" fill="#e6edf3" font-size="11">15.2%</text><text x="18" y="143" fill="#e6edf3" font-size="12">Python</text>
       <rect x="190" y="130" width="320" height="12" rx="4" fill="#21262d"/>
-      <rect x="190" y="130" width="33.354227505072664" height="12" rx="4" fill="#563d7c"/>
+      <rect x="190" y="130" width="33.3513178876278" height="12" rx="4" fill="#563d7c"/>
       <text x="525" y="141" fill="#e6edf3" font-size="11">10.4%</text><text x="18" y="167" fill="#e6edf3" font-size="12">TypeScript</text>
       <rect x="190" y="154" width="320" height="12" rx="4" fill="#21262d"/>
-      <rect x="190" y="154" width="12.554364089541625" height="12" rx="4" fill="#3572a5"/>
+      <rect x="190" y="154" width="12.553268924115937" height="12" rx="4" fill="#3572a5"/>
       <text x="525" y="165" fill="#e6edf3" font-size="11">3.9%</text><text x="18" y="191" fill="#e6edf3" font-size="12">PHP</text>
       <rect x="190" y="178" width="320" height="12" rx="4" fill="#21262d"/>
-      <rect x="190" y="178" width="3.7433150063742544" height="12" rx="4" fill="#89e051"/>
+      <rect x="190" y="178" width="3.742988462620767" height="12" rx="4" fill="#89e051"/>
       <text x="525" y="189" fill="#e6edf3" font-size="11">1.2%</text><text x="18" y="215" fill="#e6edf3" font-size="12">PLpgSQL</text>
       <rect x="190" y="202" width="320" height="12" rx="4" fill="#21262d"/>
-      <rect x="190" y="202" width="2.240285476549403" height="12" rx="4" fill="#b07219"/>
+      <rect x="190" y="202" width="2.240090047837914" height="12" rx="4" fill="#b07219"/>
       <text x="525" y="213" fill="#e6edf3" font-size="11">0.7%</text>
 </svg>
