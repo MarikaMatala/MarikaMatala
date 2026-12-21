@@ -105,8 +105,8 @@ Seuraan kehitystehtäviä GitHub Issues -osiossa ja dokumentoin suunnitellut sek
 ## 📊 GitHub activity | GitHub-aktiivisuus
 
 <p align="center">
-  <img src="./assets/github-contributions.svg" alt="GitHub contribution calendar for the past year" width="100%">
-  <img src="./assets/github-activity.svg" alt="GitHub contribution activity over the past 31 days" width="100%">
+  <img src="./assets/github-contributions.svg" alt="Public repository commit calendar for the past year" width="100%">
+  <img src="./assets/github-activity.svg" alt="Public repository commit activity over the past 31 days" width="100%">
   <img src="./assets/github-languages.svg" alt="Programming language distribution across public repositories" width="100%">
 </p>
 
