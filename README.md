@@ -25,6 +25,14 @@ Olen Suomessa asuva **tieto- ja viestintätekniikan insinööri (AMK)** ja valmi
 
 ---
 
+## 🗂️ Project management | Projektinhallinta
+
+I document development plans, completed work and future improvements in a public [Portfolio Roadmap](https://github.com/MarikaMatala/MarikaMatala/blob/main/ROADMAP.md). Active repositories use GitHub Issues to track actionable development tasks, and each project maintains a [CHANGELOG.md](https://github.com/MarikaMatala/MarikaMatala.github.io/blob/main/CHANGELOG.md) for verified changes.
+
+Dokumentoin projektien kehityssuunnitelmat, valmiit ominaisuudet ja tulevat parannukset julkisessa [Portfolio Roadmapissa](https://github.com/MarikaMatala/MarikaMatala/blob/main/ROADMAP.md). Aktiivisten repositorioiden kehitystehtäviä seurataan GitHub Issues -osiossa, ja jokaisessa projektissa ylläpidetään CHANGELOG-tiedostoa.
+
+---
+
 ## 🛠️ Technologies & tools | Teknologiat ja työkalut
 
 The badges below show each technology or tool with its logo and name. | Alla olevissa tunnuksissa näkyvät sekä teknologian tai työkalun logo että nimi.
