@@ -110,10 +110,6 @@ Seuraan kehitystehtäviä GitHub Issues -osiossa ja dokumentoin suunnitellut sek
   <img src="./assets/github-languages.svg" alt="Programming language distribution across public repositories" width="100%">
 </p>
 
-The charts are generated automatically and provide a visual overview of contributions, recent activity and languages across public repositories.  
-Kaaviot päivittyvät automaattisesti ja näyttävät visuaalisen yhteenvedon kontribuutioista, viimeaikaisesta aktiivisuudesta ja julkisten repositorioiden ohjelmointikielistä.
-
-
 ---
 
 ## 🧡 Support & contact | Tuki ja yhteydenotto
