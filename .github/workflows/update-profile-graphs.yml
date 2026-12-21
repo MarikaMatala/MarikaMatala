@@ -1,0 +1,40 @@
+name: Update GitHub profile graphs
+
+on:
+  schedule:
+    - cron: "23 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile-graphs
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate current public activity and language graphs
+        run: python scripts/update_github_graphs.py
+
+      - name: Commit updated graphs
+        run: |
+          if git diff --quiet -- assets/*.svg; then
+            echo "Profile graphs are already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/github-contributions.svg assets/github-activity.svg assets/github-languages.svg
+          git commit -m "Update GitHub profile graphs"
+          git push
