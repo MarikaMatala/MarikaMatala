@@ -104,20 +104,6 @@ Seuraan kehitystehtäviä GitHub Issues -osiossa ja dokumentoin suunnitellut sek
 
 ## 📊 GitHub activity | GitHub-aktiivisuus
 
-**Activity snapshot: 21 December 2026** · **Aktiivisuuskatsaus: 21.12.2026**
-
-I actively maintain several public repositories and work across web development, accessibility, testing, IT support, digital media and personal portfolio projects.
-
-- **Recently active projects:** [Portfolio website](https://marikamatala.github.io/), [The Cultured Vault](https://github.com/MarikaMatala/The-Cultured-Vault), [Access & Subtitle QA Toolkit](https://github.com/MarikaMatala/access-subtitle-qa-toolkit), [Remote Job Fit](https://github.com/MarikaMatala/remote-job-fit), [Personal Style & Colour Guide](https://github.com/MarikaMatala/personal-style-colour-guide) and [IT Support & Service Desk Lab](https://github.com/MarikaMatala/it-support-service-desk-lab).
-- **Latest portfolio update:** published a site-creator review archive on 21 December 2026.
-
-Ylläpidän aktiivisesti useita julkisia repositorioita. Työskentelen web-kehityksen, saavutettavuuden, testauksen, IT-tuen, digitaalisen median ja omien portfolioprojektieni parissa.
-
-- **Viimeksi päivitetyt projektit:** portfolio-sivusto, The Cultured Vault, Access & Subtitle QA Toolkit, Remote Job Fit, Personal Style & Colour Guide sekä IT Support & Service Desk Lab.
-- **Viimeisin portfoliosivuston päivitys:** sivuston tekijöitä koskeva arvosteluarkisto julkaistiin 21.12.2026.
-- **Profiilirepositorio:** kaikki tässä repositoriossa avaamani 3 pull requestia on yhdistetty.
-- **GitHub-saavutus:** Pull Shark — Bronze ×2; tavoitteena Silver-taso.
-
 <p align="center">
   <img src="./assets/github-contributions.svg" alt="GitHub contribution calendar for the past year" width="100%">
   <img src="./assets/github-activity.svg" alt="GitHub contribution activity over the past 31 days" width="100%">
@@ -126,6 +112,7 @@ Ylläpidän aktiivisesti useita julkisia repositorioita. Työskentelen web-kehit
 
 The charts are generated automatically and provide a visual overview of contributions, recent activity and languages across public repositories.  
 Kaaviot päivittyvät automaattisesti ja näyttävät visuaalisen yhteenvedon kontribuutioista, viimeaikaisesta aktiivisuudesta ja julkisten repositorioiden ohjelmointikielistä.
+
 
 ---
 
