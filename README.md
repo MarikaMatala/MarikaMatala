@@ -110,8 +110,6 @@ I actively maintain several public repositories and work across web development,
 
 - **Recently active projects:** [Portfolio website](https://marikamatala.github.io/), [The Cultured Vault](https://github.com/MarikaMatala/The-Cultured-Vault), [Access & Subtitle QA Toolkit](https://github.com/MarikaMatala/access-subtitle-qa-toolkit), [Remote Job Fit](https://github.com/MarikaMatala/remote-job-fit), [Personal Style & Colour Guide](https://github.com/MarikaMatala/personal-style-colour-guide) and [IT Support & Service Desk Lab](https://github.com/MarikaMatala/it-support-service-desk-lab).
 - **Latest portfolio update:** published a site-creator review archive on 21 December 2026.
-- **Profile repository:** all 3 pull requests opened in this repository have been merged.
-- **GitHub achievement:** Pull Shark — Bronze ×2; working towards Silver.
 
 Ylläpidän aktiivisesti useita julkisia repositorioita. Työskentelen web-kehityksen, saavutettavuuden, testauksen, IT-tuen, digitaalisen median ja omien portfolioprojektieni parissa.
 
