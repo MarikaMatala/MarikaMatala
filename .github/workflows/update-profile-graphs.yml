@@ -1,6 +1,10 @@
 name: Update GitHub profile graphs
 
 on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - "assets/*.svg"
   schedule:
     - cron: "23 5 * * *"
   workflow_dispatch:
