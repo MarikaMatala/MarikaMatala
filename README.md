@@ -97,11 +97,6 @@ Valikoima opinnoissa, projekteissa ja itsenäisessä harjoittelussa käytettyjä
 **Media & design:** photography, video production and editing, graphic design, visual storytelling and digital media.  
 **Communication:** journalism, social media, content production and audience-oriented communication.
 
-## 🗂️ Project workflow | Projektinhallinta
-
-I track development tasks with GitHub Issues and document planned and completed work in the [Portfolio Roadmap](https://github.com/MarikaMatala/MarikaMatala/blob/main/ROADMAP.md) and project changelogs.  
-Seuraan kehitystehtäviä GitHub Issues -osiossa ja dokumentoin suunnitellut sekä valmistuneet muutokset [Portfolio Roadmapiin](https://github.com/MarikaMatala/MarikaMatala/blob/main/ROADMAP.md) ja projektien muutoslokeihin.
-
 ## 📊 GitHub activity | GitHub-aktiivisuus
 
 <p align="center">
