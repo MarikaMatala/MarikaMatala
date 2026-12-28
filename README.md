@@ -91,6 +91,8 @@ Valikoima opinnoissa, projekteissa ja itsenäisessä harjoittelussa käytettyjä
 | [IT Support & Service Desk Lab](https://github.com/MarikaMatala/it-support-service-desk-lab) | Documented IT support and troubleshooting practice |
 | [WIMMA Capstone](https://wimma-capstone.jamk.fi/) | Brand identity, visual design, accessibility and UI/UX |
 
+**Project development context:** Explore the public [Portfolio & Project Roadmap](ROADMAP.md) for implemented milestones, design rationale and possible future directions across these projects.
+
 ## 🎨 Other areas of experience | Muuta osaamista
 
 **Development:** frontend and web development, application development, responsive design, APIs, accessibility and software testing.  
